@@ -1,0 +1,8 @@
+﻿namespace Lab12_Proga;
+
+public class User
+{
+    public int Id { get; set; }
+    public string FullName { get; set; } = string.Empty;  
+    public List<Note> Notes { get; set; } = new();
+}

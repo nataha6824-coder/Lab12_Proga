@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../TestProject3/TestProject3.csproj" />
+  <Project Path="Lab12_Proga.csproj" />
+</Solution>
